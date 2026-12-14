@@ -45,5 +45,5 @@ Landing zones for Nutanix Cloud Clusters, on [AWS Marketplace](https://aws.amazo
 
 <br>
 
-Pathway is made by EDEN Artificial Intelligence Ltd in the United Kingdom.<br>
+Pathway is based in the United Kingdom.<br>
 [pathway.build](https://pathway.build) and [Pathway on LinkedIn](https://www.linkedin.com/company/pathwaybuild/)
